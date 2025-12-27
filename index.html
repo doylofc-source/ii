@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoEdit Pro - Edite Vídeos Online</title>
+    </head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">VideoEdit Pro</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#editor">Editor</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#tutoriais">Tutoriais</a></li>
+                <li><a href="#contato">Suporte</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button>Login</button>
+                <button>Criar Conta Grátis</button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Edite vídeos online rápido e fácil</h1>
+        <p>A ferramenta profissional que roda direto no seu navegador. Corte, edite e exporte em 4K.</p>
+        
+        <div class="cta-container">
+            <button class="btn-primary">Começar a Editar Agora</button>
+            <button class="btn-secondary">Ver Planos</button>
+        </div>
+    </section>
+
+    <hr> <section id="editor" class="editor-interface">
+        <h2>Área de Edição</h2>
+
+        <aside class="sidebar-tools">
+            <h3>Ferramentas</h3>
+            <div class="tool-group">
+                <label for="file-upload">Upload de Arquivos</label>
+                <input type="file" id="file-upload" multiple accept="video/*,audio/*,image/*">
+                <small>Arraste e solte arquivos aqui</small>
+            </div>
+
+            <nav class="tool-menu">
+                <button>Texto / Legendas</button>
+                <button>Transições</button>
+                <button>Filtros e Efeitos</button>
+                <button>Áudio</button>
+            </nav>
+        </aside>
+
+        <main class="preview-area">
+            <div class="video-player">
+                <video id="main-preview" controls width="640">
+                    <source src="exemplo.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+
+            <div class="editor-controls">
+                <button title="Cortar/Aparar">✂️ Cortar</button>
+                <button title="Dividir Clipe">➗ Dividir</button>
+                <button title="Unir Clipes">🔗 Unir</button>
+                <button title="Excluir">🗑️ Excluir</button>
+            </div>
+        </main>
+
+        <div class="editor-header">
+            <span>Projeto: Sem Título</span>
+            <div class="export-options">
+                <label for="resolution">Resolução:</label>
+                <select id="resolution">
+                    <option value="720p">720p (HD)</option>
+                    <option value="1080p">1080p (Full HD)</option>
+                    <option value="4k">4K (Ultra HD)</option>
+                </select>
+                <button class="btn-export">Exportar Vídeo</button>
+            </div>
+        </div>
+
+        <footer class="timeline-area">
+            <h3>Linha do Tempo (Timeline)</h3>
+            <div class="timeline-tracks">
+                <div class="track video-track">Trilha de Vídeo 1</div>
+                <div class="track audio-track">Trilha de Áudio 1</div>
+                <div class="track text-track">Trilha de Legendas</div>
+            </div>
+        </footer>
+    </section>
+
+    <hr>
+
+    <section id="modelos">
+        <h2>Modelos Prontos</h2>
+        <p>Comece com um design profissional.</p>
+
+        <div class="template-grid">
+            <article class="template-card">
+                <h3>Vídeos para Redes Sociais</h3>
+                <p>Formatos verticais (Stories, TikTok).</p>
+                <button>Usar Modelo</button>
+            </article>
+
+            <article class="template-card">
+                <h3>Eventos e Convites</h3>
+                <p>Aniversários e casamentos.</p>
+                <button>Usar Modelo</button>
+            </article>
+
+            <article class="template-card">
+                <h3>Intros para YouTube</h3>
+                <p>Aberturas dinâmicas.</p>
+                <button>Usar Modelo</button>
+            </article>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="planos">
+        <h2>Nossos Planos</h2>
+        
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Recursos</th>
+                    <th>Grátis</th>
+                    <th>Pro</th>
+                    <th>Empresa</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Marca d'água</td>
+                    <td>Sim</td>
+                    <td>Não</td>
+                    <td>Não</td>
+                </tr>
+                <tr>
+                    <td>Resolução Máxima</td>
+                    <td>720p</td>
+                    <td>4K</td>
+                    <td>8K</td>
+                </tr>
+                <tr>
+                    <td>Armazenamento</td>
+                    <td>1GB</td>
+                    <td>100GB</td>
+                    <td>Ilimitado</td>
+                </tr>
+                <tr>
+                    <td>Preço</td>
+                    <td>R$ 0,00</td>
+                    <td>R$ 29,90/mês</td>
+                    <td>Sob Consulta</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td></td>
+                    <td><button>Escolher Grátis</button></td>
+                    <td><button>Assinar Pro</button></td>
+                    <td><button>Contatar Vendas</button></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="tutoriais">
+        <h2>Aprenda a Editar</h2>
+        <ul>
+            <li>
+                <strong>Básico:</strong> <a href="#">Como cortar e juntar vídeos</a>
+            </li>
+            <li>
+                <strong>Intermediário:</strong> <a href="#">Adicionando transições suaves</a>
+            </li>
+            <li>
+                <strong>Avançado:</strong> <a href="#">Correção de cor e Color Grading</a>
+            </li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="contato">
+        <h2>Fale Conosco</h2>
+        
+        <form action="/enviar-suporte" method="POST">
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto">
+                    <option value="duvida">Dúvida Técnica</option>
+                    <option value="faturamento">Pagamentos</option>
+                    <option value="bug">Reportar Erro</option>
+                </select>
+            </div>
+            <div>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            </div>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+
+        <div class="faq">
+            <h3>Perguntas Frequentes (FAQ)</h3>
+            <details>
+                <summary>Como cancelo minha assinatura?</summary>
+                <p>Vá até as configurações da conta e clique em cancelar.</p>
+            </details>
+            <details>
+                <summary>Quais formatos de vídeo são aceitos?</summary>
+                <p>Aceitamos MP4, MOV, AVI e MKV.</p>
+            </details>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 VideoEdit Pro. Todos os direitos reservados.</p>
+        <ul>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
